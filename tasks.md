@@ -1,6 +1,22 @@
 # productivity-hub
-Learning Progress Till Now -> 1402 days (13/02/2023 to 18/12/2026)
+Learning Progress Till Now -> 1406 days (13/02/2023 to 22/12/2026)
 <details><summary><u>Day 1401 - Day 1410 ~ December 17, 2026 - December 26, 2026</u></summary><p>
+<details><summary><u>Day 1406</u></summary><p>
+
+- ✔️ [Completed Daily Workout Problem in Elevate](https://github.com/rohan-cce/productivity-hub/blob/main/images/elevate/D1368-D1500/d1406e1.png)
+- ✔️ [Completed Daily Workout Problem in lumosity](https://github.com/rohan-cce/productivity-hub/blob/main/images/lumosity/D1368-D1500/d1406ls1.png)
+- ✔️ [Completed One Challenge in Brilliant](https://github.com/rohan-cce/productivity-hub/blob/main/images/brilliant/D1368-D1500/d1406b1.png)
+- ✔️ Chess.com 
+  - ✔️ [Solved Some Puzzles](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1406chs1.png)
+  - ✔️ [Played Puzzle Rush](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1406chs2.png)
+  - ✔️ [Played puzzle battle with random person](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1406chs3.png)
+  - ✔️ [Solved Daily Puzzle](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1406chs4.png)
+- 💻 Technical / Curiosity Learning
+  - 💻 [Youtube case study -> "RBI hiked Repo Rate 50 Basis Points | What is Repo Rate | Monetary Policy, Macroeconomics"](https://www.youtube.com/watch?v=2HnDk0zOiI0)
+  - 💻 [Youtube case study -> "How Do You Restore a 100 TB Database in Seconds?"](https://www.youtube.com/watch?v=iWn6OTUsS28)
+  - 💰📈 [Finshots ~ "Can AI really fix America's $39 trillion debt problem?"](https://finshots.in/archive/can-ai-really-fix-americas-39-trillion-debt-problem/)
+  - 📰 [Daily English News -> "Anthropic unveils new safeguards to curb AI autonomy, self-improvement"](https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/)
+</p></details>
 <details><summary><u>Day 1402</u></summary><p>
 
 - ✔️ [Completed Daily Workout Problem in Elevate](https://github.com/rohan-cce/productivity-hub/blob/main/images/elevate/D1368-D1500/d1402e1.png)
