@@ -1,6 +1,34 @@
 # productivity-hub
-Learning Progress Till Now -> 1406 days (13/02/2023 to 22/12/2026)
+Learning Progress Till Now -> 1407 days (13/02/2023 to 23/12/2026)
 <details><summary><u>Day 1401 - Day 1410 ~ December 17, 2026 - December 26, 2026</u></summary><p>
+
+<details><summary><u>Day 1407</u></summary><p>
+
+- ✔️ [Completed Daily Workout Problem in Elevate](https://github.com/rohan-cce/productivity-hub/blob/main/images/elevate/D1368-D1500/d1407e1.png)
+
+- ✔️ [Completed Daily Workout Problem in lumosity](https://github.com/rohan-cce/productivity-hub/blob/main/images/lumosity/D1368-D1500/d1407ls1.png)
+
+- ✔️ [Completed One Challenge in Brilliant](https://github.com/rohan-cce/productivity-hub/blob/main/images/brilliant/D1368-D1500/d1407b1.png)
+
+- ✔️ Chess.com 
+
+  - ✔️ [Solved Some Puzzles](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1407chs1.png)
+
+  - ✔️ [Played Puzzle Rush](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1407chs2.png)
+
+  - ✔️ [Solved Daily Puzzle](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1407chs4.png)
+
+- 💻 Technical / Curiosity Learning
+
+  - 💻 [Youtube case study -> "How ISRO bailed India out of a dangerous American dependency"](https://youtu.be/4MIns4w09fI)
+
+  - 💻 [Java blog -> "String Operations with Java Streams"](https://www.baeldung.com/java-stream-operations-on-strings)
+
+  - 💰📈 [Finshots ~ "Why short selling may be good for investors"](https://finshots.in/archive/why-short-selling-may-be-good-for-investors-2/)
+
+  - 📰 [Daily English News -> "New US chip bill threatens to widen tech war pain to suppliers, allies"](https://www.reuters.com/world/china/new-us-chip-bill-threatens-widen-tech-war-pain-suppliers-allies-2026-12-22/)
+
+</p></details>
 <details><summary><u>Day 1406</u></summary><p>
 
 - ✔️ [Completed Daily Workout Problem in Elevate](https://github.com/rohan-cce/productivity-hub/blob/main/images/elevate/D1368-D1500/d1406e1.png)
