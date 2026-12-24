@@ -1,6 +1,21 @@
 # productivity-hub
-Learning Progress Till Now -> 1407 days (13/02/2023 to 23/12/2026)
+Learning Progress Till Now -> 1408 days (13/02/2023 to 24/12/2026)
 <details><summary><u>Day 1401 - Day 1410 ~ December 17, 2026 - December 26, 2026</u></summary><p>
+<details><summary><u>Day 1408</u></summary><p>
+
+- ✔️ [Completed Daily Workout Problem in Elevate](https://github.com/rohan-cce/productivity-hub/blob/main/images/elevate/D1368-D1500/d1408e1.png)
+- ✔️ [Completed Daily Workout Problem in lumosity](https://github.com/rohan-cce/productivity-hub/blob/main/images/lumosity/D1368-D1500/d1408ls1.png)
+- ✔️ [Completed One Challenge in Brilliant](https://github.com/rohan-cce/productivity-hub/blob/main/images/brilliant/D1368-D1500/d1408b1.png)
+- ✔️ Chess.com 
+  - ✔️ [Solved Some Puzzles](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1408chs1.png)
+  - ✔️ [Played Puzzle Rush](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1408chs2.png)
+  - ✔️ [Played puzzle battle with random person](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1408chs3.png)
+  - ✔️ [Solved Daily Puzzle](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1408chs4.png)
+- 💻 Technical / Curiosity Learning
+  - 💻 [Youtube case study -> "What's Wrong With Azure? The Real Cause of Microsoft's Global Outages"](https://youtu.be/IVfBkdpDCSQ)
+  - 💰📈 [Finshots ~ "Why are investors suddenly obsessed with schools?"](https://finshots.in/archive/pe-investors-buying-indian-schools/)
+  - 📰 [Daily English News -> "Data breach at South Korean power corp leads to leak of classified military documents"](https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/)
+</p></details>
 <details><summary><u>Day 1407</u></summary><p>
 
 - ✔️ [Completed Daily Workout Problem in Elevate](https://github.com/rohan-cce/productivity-hub/blob/main/images/elevate/D1368-D1500/d1407e1.png)
