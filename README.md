@@ -1,5 +1,28 @@
 # productivity-hub
-Learning Progress Till Now -> 1410 days (13/02/2023 to 26/12/2026)
+Learning Progress Till Now -> 1411 days (13/02/2023 to 27/12/2026)
+<details><summary><u>Day 1411 - Day 1420 ~ December 27, 2026 - January 05, 2027</u></summary><p>
+
+<details><summary><u>Day 1411</u></summary><p>
+
+- ✔️ [Completed Daily Workout Problem in Elevate](https://github.com/rohan-cce/productivity-hub/blob/main/images/elevate/D1368-D1500/d1411e1.png)
+
+- ✔️ [Completed Daily Workout Problem in lumosity](https://github.com/rohan-cce/productivity-hub/blob/main/images/lumosity/D1368-D1500/d1411ls1.png)
+
+- ✔️ [Completed One Challenge in Brilliant](https://github.com/rohan-cce/productivity-hub/blob/main/images/brilliant/D1368-D1500/d1411b1.png)
+
+- ✔️ Chess.com 
+
+  - ✔️ [Solved Some Puzzles](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1411chs1.png)
+
+  - ✔️ [Played Puzzle Rush](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1411chs2.png)
+
+  - ✔️ [Played puzzle battle with random person](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1411chs3.png)
+
+  - ✔️ [Solved Daily Puzzle](https://github.com/rohan-cce/productivity-hub/blob/main/images/chess/D1368-D1500/d1411chs4.png)
+</p></details>
+
+</p></details>
+
 <details><summary><u>Day 1401 - Day 1410 ~ December 17, 2026 - December 26, 2026</u></summary><p>
 
 <details><summary><u>Day 1410</u></summary><p>
