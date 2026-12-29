@@ -1,6 +1,15 @@
 # productivity-hub
-Learning Progress Till Now -> 1412 days (13/02/2023 to 28/12/2026)
+Learning Progress Till Now -> 1413 days (13/02/2023 to 29/12/2026)
 <details><summary><u>Day 1411 - Day 1420 ~ December 27, 2026 - January 05, 2027</u></summary><p>
+
+<details><summary><u>Day 1413</u></summary><p>
+
+- ✔️ [Completed Daily Workout Problem in Elevate](https://github.com/rohan-cce/productivity-hub/blob/main/images/elevate/D1368-D1500/d1413e1.png)
+
+- ✔️ [Completed Daily Workout Problem in lumosity](https://github.com/rohan-cce/productivity-hub/blob/main/images/lumosity/D1368-D1500/d1413ls1.png)
+
+- ✔️ [Completed One Challenge in Brilliant](https://github.com/rohan-cce/productivity-hub/blob/main/images/brilliant/D1368-D1500/d1413b1.png)
+</p></details>
 
 <details><summary><u>Day 1412</u></summary><p>
 
